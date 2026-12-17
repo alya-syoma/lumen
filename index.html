@@ -4,9 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LUMEN CRAFT — Авторські свічки та декор ручної роботи</title>
-  <link rel="preconnect" href="https://googleapis.com">
-  <link rel="preconnect" href="https://gstatic.com" crossorigin>
-  <link href="https://googleapis.com" rel="stylesheet">
   <style>
     :root {
       --bg: #FAF7F2;
@@ -30,7 +27,7 @@
     }
 
     body {
-      font-family: 'Montserrat', sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background-color: var(--bg);
       color: var(--text);
       line-height: 1.6;
@@ -38,7 +35,7 @@
     }
 
     h1, h2, h3, .serif {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: Georgia, "Times New Roman", serif;
       font-weight: 600;
       line-height: 1.2;
     }
@@ -54,12 +51,11 @@
       padding: 0 20px;
     }
 
-    /* Header */
     header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(250, 247, 242, 0.92);
+      background: rgba(250, 247, 242, 0.95);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
@@ -72,10 +68,10 @@
     }
 
     .logo {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 24px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 23px;
       font-weight: 600;
-      letter-spacing: 1px;
+      letter-spacing: 1.5px;
     }
 
     nav {
@@ -99,7 +95,7 @@
       cursor: pointer;
       transition: all 0.25s ease;
       border: none;
-      font-family: 'Montserrat', sans-serif;
+      font-family: inherit;
     }
 
     .btn-primary {
@@ -123,9 +119,8 @@
       color: #fff;
     }
 
-    /* Hero */
     .hero {
-      padding: 64px 0 80px;
+      padding: 56px 0 72px;
     }
 
     .hero-grid {
@@ -142,13 +137,13 @@
       color: var(--accent);
       border-radius: 50px;
       font-size: 12px;
-      font-weight: 500;
+      font-weight: 600;
       margin-bottom: 16px;
       letter-spacing: 0.5px;
     }
 
     .hero h1 {
-      font-size: 48px;
+      font-size: 46px;
       margin-bottom: 20px;
     }
 
@@ -170,29 +165,25 @@
       border-radius: 24px;
       overflow: hidden;
       aspect-ratio: 4 / 5;
+      background: linear-gradient(145deg, #EFE7DC 0%, #DFD1C0 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
       box-shadow: 0 20px 40px rgba(44, 39, 36, 0.08);
     }
 
-    .hero-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    /* Sections */
     section {
-      padding: 72px 0;
+      padding: 68px 0;
     }
 
     .section-header {
       text-align: center;
       max-width: 600px;
-      margin: 0 auto 48px;
+      margin: 0 auto 44px;
     }
 
     .section-header h2 {
-      font-size: 38px;
+      font-size: 36px;
       margin-bottom: 12px;
     }
 
@@ -201,7 +192,6 @@
       font-size: 15px;
     }
 
-    /* Filters */
     .filters {
       display: flex;
       justify-content: center;
@@ -219,7 +209,7 @@
       font-size: 13px;
       cursor: pointer;
       transition: 0.2s;
-      font-family: 'Montserrat', sans-serif;
+      font-family: inherit;
     }
 
     .filter-btn.active, .filter-btn:hover {
@@ -228,7 +218,6 @@
       border-color: var(--text);
     }
 
-    /* Catalog Grid */
     .catalog-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -254,30 +243,23 @@
       position: relative;
       aspect-ratio: 1 / 1;
       overflow: hidden;
-      background: #F0EAE1;
-    }
-
-    .card-img img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.4s ease;
-    }
-
-    .card:hover .card-img img {
-      transform: scale(1.04);
+      background: #F4EDE4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .status-tag {
       position: absolute;
       top: 12px;
       left: 12px;
-      padding: 4px 10px;
+      padding: 4px 12px;
       border-radius: 50px;
       font-size: 11px;
-      font-weight: 500;
-      background: rgba(255, 255, 255, 0.92);
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.94);
       color: var(--text);
+      z-index: 2;
     }
 
     .status-tag.preorder {
@@ -293,14 +275,14 @@
     }
 
     .card-title {
-      font-size: 22px;
-      margin-bottom: 6px;
+      font-size: 21px;
+      margin-bottom: 8px;
     }
 
     .card-desc {
       font-size: 13px;
       color: var(--muted);
-      margin-bottom: 16px;
+      margin-bottom: 18px;
       flex-grow: 1;
     }
 
@@ -314,10 +296,9 @@
 
     .price {
       font-size: 17px;
-      font-weight: 600;
+      font-weight: 700;
     }
 
-    /* Info Blocks */
     .info-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -332,7 +313,7 @@
     }
 
     .info-box h3 {
-      font-size: 24px;
+      font-size: 22px;
       margin-bottom: 10px;
     }
 
@@ -341,11 +322,10 @@
       color: var(--muted);
     }
 
-    /* About */
     .about-box {
       background: #EFE8DE;
       border-radius: 24px;
-      padding: 48px;
+      padding: 44px;
       display: grid;
       grid-template-columns: 1fr 1.2fr;
       gap: 40px;
@@ -356,15 +336,12 @@
       border-radius: 16px;
       overflow: hidden;
       aspect-ratio: 4 / 3;
+      background: #E2D5C5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
-    .about-img img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    /* Footer */
     footer {
       background: var(--text);
       color: #EAE4DC;
@@ -375,13 +352,14 @@
     .socials {
       display: flex;
       justify-content: center;
-      gap: 16px;
+      gap: 14px;
       margin: 20px 0 28px;
+      flex-wrap: wrap;
     }
 
     .social-link {
       padding: 10px 20px;
-      border: 1px solid rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.25);
       border-radius: 50px;
       font-size: 13px;
       transition: 0.2s;
@@ -392,7 +370,6 @@
       color: var(--text);
     }
 
-    /* Modal */
     .modal-overlay {
       position: fixed;
       inset: 0;
@@ -410,32 +387,26 @@
 
     .modal {
       background: var(--surface);
-      max-width: 440px;
+      max-width: 430px;
       width: 100%;
       border-radius: 20px;
       padding: 28px;
       position: relative;
-      animation: fadeIn 0.2s ease;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: scale(0.96); }
-      to { opacity: 1; transform: scale(1); }
     }
 
     .modal-close {
       position: absolute;
-      top: 18px;
+      top: 16px;
       right: 18px;
       background: none;
       border: none;
-      font-size: 22px;
+      font-size: 24px;
       cursor: pointer;
       color: var(--muted);
     }
 
     .modal h3 {
-      font-size: 28px;
+      font-size: 26px;
       margin-bottom: 8px;
     }
 
@@ -443,7 +414,7 @@
       background: var(--bg);
       padding: 12px 16px;
       border-radius: 10px;
-      margin: 14px 0 20px;
+      margin: 14px 0 18px;
       font-size: 14px;
       border: 1px solid var(--border);
     }
@@ -464,18 +435,17 @@
       padding: 11px 14px;
       border-radius: 10px;
       border: 1px solid var(--border);
-      font-family: 'Montserrat', sans-serif;
+      font-family: inherit;
       font-size: 14px;
     }
 
     .messenger-buttons {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1fr;
       gap: 10px;
       margin-top: 18px;
     }
 
-    /* Responsive */
     @media (max-width: 900px) {
       .hero-grid, .about-box {
         grid-template-columns: 1fr;
@@ -484,7 +454,7 @@
         grid-template-columns: repeat(2, 1fr);
       }
       .hero h1 {
-        font-size: 38px;
+        font-size: 36px;
       }
     }
 
@@ -502,3 +472,316 @@
         padding: 28px 20px;
       }
     }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container header-inner">
+      <a href="#" class="logo">LUMEN CRAFT</a>
+      <nav>
+        <a href="#catalog">Каталог</a>
+        <a href="#delivery">Доставка та оплата</a>
+        <a href="#about">Про майстерню</a>
+      </nav>
+      <a href="#catalog" class="btn btn-primary" style="padding: 9px 18px; font-size: 13px;">Обрати виріб</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">Ручна робота • Натуральний віск</span>
+        <h1>Затишок, створений власноруч для вашого дому</h1>
+        <p>Авторські аромасвічки, гіпсові підноси та подарункові набори з натуральних матеріалів. Кожен виріб заливається вручну з турботою про деталі.</p>
+        <div class="hero-actions">
+          <a href="#catalog" class="btn btn-primary">Переглянути вітрину</a>
+          <a href="#delivery" class="btn btn-outline">Умови замовлення</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <svg width="240" height="300" viewBox="0 0 240 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="45" y="110" width="150" height="145" rx="18" fill="#FAF7F2" stroke="#A67B5B" stroke-width="2"/>
+          <rect x="65" y="145" width="110" height="75" rx="8" fill="#EFE8DE"/>
+          <text x="120" y="180" text-anchor="middle" fill="#2C2724" font-family="Georgia, serif" font-size="14" letter-spacing="2">LUMEN</text>
+          <text x="120" y="198" text-anchor="middle" fill="#756C65" font-family="sans-serif" font-size="9" letter-spacing="1.5">SOY CANDLE</text>
+          <path d="M120 55C120 55 134 74 134 86C134 93.732 127.732 100 120 100C112.268 100 106 93.732 106 86C106 74 120 55 120 55Z" fill="#D99B52"/>
+          <line x1="120" y1="98" x2="120" y2="110" stroke="#2C2724" stroke-width="2.5"/>
+          <ellipse cx="120" cy="262" rx="95" ry="12" fill="#C9B8A3" opacity="0.5"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog">
+    <div class="container">
+      <div class="section-header">
+        <h2>Вітрина виробів</h2>
+        <p>Актуальні позиції та ціни. Натисніть «Замовити», щоб оформити покупку без довгого очікування відповіді в Direct.</p>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" onclick="filterItems('all', this)">Усі вироби</button>
+        <button class="filter-btn" onclick="filterItems('candles', this)">Аромасвічки</button>
+        <button class="filter-btn" onclick="filterItems('decor', this)">Декор з гіпсу</button>
+        <button class="filter-btn" onclick="filterItems('sets', this)">Подарункові набори</button>
+      </div>
+
+      <div class="catalog-grid">
+        <div class="card" data-category="candles">
+          <div class="card-img">
+            <span class="status-tag">В наявності</span>
+            <svg width="160" height="160" viewBox="0 0 160 160" fill="none">
+              <rect x="40" y="55" width="80" height="80" rx="12" fill="#FFFFFF" stroke="#A67B5B" stroke-width="2"/>
+              <rect x="52" y="75" width="56" height="40" rx="6" fill="#EFE8DE"/>
+              <path d="M80 28C80 28 88 38 88 45C88 49.4 84.4 53 80 53C75.6 53 72 49.4 72 45C72 38 80 28 80 28Z" fill="#D99B52"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Свічка «Сандал та тепла ваніль»</h3>
+            <p class="card-desc">Соєвий віск, дерев'яний ґніт із легким потріскуванням. Об'єм 200 мл, час горіння до 40 годин.</p>
+            <div class="card-footer">
+              <span class="price">480 грн</span>
+              <button class="btn btn-primary" style="padding: 9px 18px;" onclick="openModal('Свічка «Сандал та тепла ваніль»', '480 грн')">Замовити</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-category="decor">
+          <div class="card-img">
+            <span class="status-tag">В наявності</span>
+            <svg width="160" height="160" viewBox="0 0 160 160" fill="none">
+              <rect x="24" y="65" width="112" height="44" rx="22" fill="#FFFFFF" stroke="#A67B5B" stroke-width="2"/>
+              <rect x="34" y="73" width="92" height="28" rx="14" fill="#FAF7F2"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Овальний піднос «Мармур»</h3>
+            <p class="card-desc">Високоміцний скульптурний гіпс, покритий захисним вологостійким лаком. Розмір 18×9 см.</p>
+            <div class="card-footer">
+              <span class="price">320 грн</span>
+              <button class="btn btn-primary" style="padding: 9px 18px;" onclick="openModal('Овальний піднос «Мармур»', '320 грн')">Замовити</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-category="sets">
+          <div class="card-img">
+            <span class="status-tag preorder">Під замовлення (2 дні)</span>
+            <svg width="160" height="160" viewBox="0 0 160 160" fill="none">
+              <rect x="32" y="52" width="96" height="76" rx="10" fill="#FFFFFF" stroke="#A67B5B" stroke-width="2"/>
+              <line x1="80" y1="52" x2="80" y2="128" stroke="#A67B5B" stroke-width="3"/>
+              <line x1="32" y1="88" x2="128" y2="88" stroke="#A67B5B" stroke-width="3"/>
+              <circle cx="72" cy="46" r="8" stroke="#A67B5B" stroke-width="2" fill="none"/>
+              <circle cx="88" cy="46" r="8" stroke="#A67B5B" stroke-width="2" fill="none"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Набір «Затишний вечір»</h3>
+            <p class="card-desc">Аромасвічка 200 мл, гіпсова підставка, сірники у скляному флаконі та святкове пакування зі стрічкою.</p>
+            <div class="card-footer">
+              <span class="price">890 грн</span>
+              <button class="btn btn-primary" style="padding: 9px 18px;" onclick="openModal('Набір «Затишний вечір»', '890 грн')">Замовити</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-category="candles">
+          <div class="card-img">
+            <span class="status-tag">В наявності</span>
+            <svg width="160" height="160" viewBox="0 0 160 160" fill="none">
+              <rect x="38" y="52" width="84" height="84" rx="14" fill="#D5B895" stroke="#8C6345" stroke-width="2"/>
+              <rect x="50" y="74" width="60" height="40" rx="6" fill="#FAF7F2"/>
+              <path d="M80 26C80 26 88 36 88 43C88 47.4 84.4 51 80 51C75.6 51 72 47.4 72 43C72 36 80 26 80 26Z" fill="#D99B52"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Свічка «Стиглий інжир та кедр»</h3>
+            <p class="card-desc">Глибокий деревний аромат у матовому бурштиновому склі. Бавовняний ґніт, 250 мл.</p>
+            <div class="card-footer">
+              <span class="price">540 грн</span>
+              <button class="btn btn-primary" style="padding: 9px 18px;" onclick="openModal('Свічка «Стиглий інжир та кедр»', '540 грн')">Замовити</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-category="decor">
+          <div class="card-img">
+            <span class="status-tag">В наявності</span>
+            <svg width="160" height="160" viewBox="0 0 160 160" fill="none">
+              <circle cx="80" cy="88" r="38" fill="#FFFFFF" stroke="#A67B5B" stroke-width="2"/>
+              <path d="M42 84H118" stroke="#A67B5B" stroke-width="2"/>
+              <circle cx="80" cy="45" r="6" fill="#A67B5B"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Шкатулка для прикрас «Мінімал»</h3>
+            <p class="card-desc">Ідеальна для зберігання каблучок, сережок або дрібниць. Колір молочний або теплий беж.</p>
+            <div class="card-footer">
+              <span class="price">390 грн</span>
+              <button class="btn btn-primary" style="padding: 9px 18px;" onclick="openModal('Шкатулка для прикрас «Мінімал»', '390 грн')">Замовити</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-category="sets">
+          <div class="card-img">
+            <span class="status-tag preorder">Під замовлення (3 дні)</span>
+            <svg width="160" height="160" viewBox="0 0 160 160" fill="none">
+              <rect x="26" y="68" width="32" height="48" rx="6" fill="#FFFFFF" stroke="#A67B5B" stroke-width="2"/>
+              <rect x="64" y="68" width="32" height="48" rx="6" fill="#EFE8DE" stroke="#A67B5B" stroke-width="2"/>
+              <rect x="102" y="68" width="32" height="48" rx="6" fill="#FFFFFF" stroke="#A67B5B" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Дегустаційний сет (3 аромати)</h3>
+            <p class="card-desc">Три свічки по 100 мл із різними ароматами, щоб обрати свій улюблений або зробити комплімент близьким.</p>
+            <div class="card-footer">
+              <span class="price">750 грн</span>
+              <button class="btn btn-primary" style="padding: 9px 18px;" onclick="openModal('Дегустаційний сет (3 аромати)', '750 грн')">Замовити</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="delivery" style="background: #F3EDE4;">
+    <div class="container">
+      <div class="section-header">
+        <h2>Як замовити та отримати</h2>
+        <p>Прості та прозорі умови без зайвих переписок</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-box">
+          <h3>1. Оформлення</h3>
+          <p>Оберіть виріб на вітрині, натисніть «Замовити» та вкажіть контакт для зв'язку. Я підтверджу наявність протягом 15 хвилин.</p>
+        </div>
+        <div class="info-box">
+          <h3>2. Оплата</h3>
+          <p>Оплата на офіційний рахунок ФОП (IBAN) або передоплата 150 грн при оформленні післяплатою на пошті.</p>
+        </div>
+        <div class="info-box">
+          <h3>3. Доставка</h3>
+          <p>Відправка Новою Поштою та Укрпоштою щодня. Надійно пакуємо кожен виріб у пухирчасту плівку та коробку за наш рахунок.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="about-box">
+        <div class="about-img">
+          <svg width="160" height="120" viewBox="0 0 160 120" fill="none">
+            <circle cx="80" cy="60" r="42" fill="#FAF7F2" stroke="#A67B5B" stroke-width="2"/>
+            <text x="80" y="64" text-anchor="middle" fill="#A67B5B" font-family="Georgia, serif" font-size="16">HANDMADE</text>
+          </svg>
+        </div>
+        <div>
+          <span class="badge">Про майстерню</span>
+          <h2 style="font-size: 34px; margin-bottom: 16px;">Привіт! Я Олена, засновниця LUMEN CRAFT</h2>
+          <p style="color: var(--muted); margin-bottom: 16px;">Вже два роки я створюю вироби, які наповнюють дім теплом та спокоєм. Використовую лише сертифікований соєвий віск та аромаолії без фталатів.</p>
+          <p style="color: var(--muted); margin-bottom: 24px;">Якщо вам потрібен індивідуальний колір гіпсу або корпоративні подарунки зі стрічкою вашого бренду — напишіть мені, із радістю реалізую ідею.</p>
+          <button class="btn btn-primary" onclick="openModal('Індивідуальне замовлення', 'за розрахунком')">Обговорити індивідуальне замовлення</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="logo" style="font-size: 26px; color: #fff;">LUMEN CRAFT</div>
+      <p style="font-size: 14px; opacity: 0.75; margin-top: 8px;">Ручна робота • Відправка по всій Україні</p>
+      <div class="socials">
+        <a href="#catalog" class="social-link">Instagram</a>
+        <a href="#catalog" class="social-link">Telegram</a>
+        <a href="#catalog" class="social-link">Threads</a>
+      </div>
+      <p style="font-size: 12px; opacity: 0.5;">© 2026 LUMEN CRAFT. Усі права захищено.</p>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="orderModal" onclick="closeModalOutside(event)">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal()">×</button>
+      <h3>Швидке замовлення</h3>
+      <p style="font-size: 13px; color: var(--muted);">Заповніть дані — повідомлення для майстра сформується автоматично.</p>
+      
+      <div class="selected-item" id="selectedItemText">
+        Товар: <strong>—</strong>
+      </div>
+
+      <div class="form-group">
+        <label>Ваше ім'я</label>
+        <input type="text" id="clientName" placeholder="Наприклад, Марія">
+      </div>
+
+      <div class="form-group">
+        <label>Спосіб доставки</label>
+        <select id="deliveryMethod">
+          <option value="Нова Пошта">Нова Пошта</option>
+          <option value="Укрпошта">Укрпошта</option>
+          <option value="Самовивіз (Київ)">Самовивіз (Київ)</option>
+        </select>
+      </div>
+
+      <div class="messenger-buttons">
+        <button class="btn btn-primary" onclick="copyOrder()">Скопіювати замовлення для Direct</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let currentProduct = '';
+    let currentPrice = '';
+
+    function filterItems(category, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      document.querySelectorAll('.card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    function openModal(product, price) {
+      currentProduct = product;
+      currentPrice = price;
+      document.getElementById('selectedItemText').innerHTML = 'Обрано: <strong>' + product + '</strong> (' + price + ')';
+      document.getElementById('orderModal').classList.add('open');
+    }
+
+    function closeModal() {
+      document.getElementById('orderModal').classList.remove('open');
+    }
+
+    function closeModalOutside(e) {
+      if (e.target.id === 'orderModal') {
+        closeModal();
+      }
+    }
+
+    function buildOrderText() {
+      const name = document.getElementById('clientName').value.trim() || 'Не вказано';
+      const delivery = document.getElementById('deliveryMethod').value;
+      return 'Вітаю! Хочу замовити:\n• Виріб: ' + currentProduct + '\n• Ціна: ' + currentPrice + '\n• Ім\'я: ' + name + '\n• Доставка: ' + delivery;
+    }
+
+    function copyOrder() {
+      const text = buildOrderText();
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(text).then(function() {
+          alert('Текст замовлення скопійовано! Тепер його можна просто вставити в Direct Instagram.');
+        });
+      } else {
+        alert(text);
+      }
+    }
+  </script>
+</body>
+</html>
